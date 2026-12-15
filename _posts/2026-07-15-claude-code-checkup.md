@@ -36,5 +36,3 @@ Tool 자체를 직접 비활성화하는 방법도 있지만, 필요한 Tool까�
 - <https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/manage-tool-context>
 - <https://www.reddit.com/r/ClaudeAI/comments/1qdfb77/isnt_tool_definitions_taking_too_much_tokens_for/>
 - <https://www.jdhodges.com/blog/claude-code-context-slash-command-token-usage/>
-
-[Medium 원문](https://lhr0419.medium.com/p/cbd071193f0e)
